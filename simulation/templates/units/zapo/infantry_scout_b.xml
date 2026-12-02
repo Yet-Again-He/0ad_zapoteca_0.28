@@ -7,7 +7,7 @@
   </Attack>
   <Identity>
     <Civ>zapo</Civ>
-    <Lang>nahuatl</Lang>
+    <Lang>zapotec</Lang>
     <GenericName>Zapotec Scout</GenericName>
     <SpecificName>Nikwã-so</SpecificName>
     <VisibleClasses datatype="tokens">Guerilla</VisibleClasses>

@@ -5,7 +5,6 @@
   </Builder>
   <Identity>
     <Civ>zapo</Civ>
-    <Lang>nahuatl</Lang>
     <SelectionGroupName>units/zapo/infantry_spearman_b</SelectionGroupName>
     <SpecificName>Nike'yuchisllo'</SpecificName>
     <VisibleClasses datatype="tokens">Guerilla</VisibleClasses>
